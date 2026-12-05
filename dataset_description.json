@@ -1,0 +1,20 @@
+{
+  "Name": "SSVEP-recognition (Minami et al., 2019)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Tetsuto Minami"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.6084/m9.figshare.9970619.v1",
+      "URL": "https://figshare.com/articles/SSVEP-recognition/9970619/1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/SSVEP-recognition/9970619/1"
+  ],
+  "Version": "1.0.1",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}
