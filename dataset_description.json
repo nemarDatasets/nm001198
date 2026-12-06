@@ -4,9 +4,7 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Tetsuto Minami",
-    "Kodai Azuma",
-    "Shigeki Nakauchi"
+    "Tetsuto Minami"
   ],
   "SourceDatasets": [
     {
@@ -18,7 +16,7 @@
     "https://doi.org/10.1371/journal.pone.0235309",
     "https://figshare.com/articles/SSVEP-recognition/9970619/1"
   ],
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
   "GeneratedBy": [
     {

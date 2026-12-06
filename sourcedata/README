@@ -2,4 +2,4 @@
 
 Source deposit: Tetsuto Minami, "SSVEP-recognition", Figshare v1, https://doi.org/10.6084/m9.figshare.9970619.v1 (`https://figshare.com/articles/SSVEP-recognition/9970619/1`, DataCite rights `CC-BY-4.0`).
 
-- All 88 upstream files (`44` EEGLAB `.set` headers + `44` `.fdt` float32 signal binaries: `s1_exp1`..`s11_exp4`) were converted one-to-one into `sub-01`..`sub-11` (`task-exp1`..`task-exp4`) in IEEE float32 BrainVision format.
+- All 88 upstream files (`44` EEGLAB `.set` headers + `44` `.fdt` float32 signal binaries: `s1_exp1`..`s11_exp4`) were converted one-to-one into `sub-01`..`sub-11`, single task `task-ssveprecognition`, `run-1`..`run-4` (`run-k` = upstream `exp<k>` = experimental block `k` of 4) in IEEE float32 BrainVision format.
