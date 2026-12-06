@@ -1,9 +1,39 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "SSVEP-recognition (Minami et al., 2019)",
+  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings from 11 participants viewing flickering (7.5 Hz) 2-tone Mooney/ambiguous images and their corresponding grayscale images. The dataset investigates how steady-state visually evoked potentials (SSVEPs) are modulated by perceptual recognition conditions. Data were downsampled to 200 Hz and converted to BIDS in BrainVision format from the original figshare release.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
-    "Tetsuto Minami": {}
+    "Tetsuto Minami": {
+      "orcid": "0000-0003-3034-6195"
+    },
+    "Kodai Azuma": {},
+    "Shigeki Nakauchi": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "steady-state visually evoked potentials"
+    },
+    {
+      "term": "visual perception"
+    },
+    {
+      "term": "Mooney figures"
+    },
+    {
+      "term": "object recognition"
+    },
+    {
+      "term": "Evoked Potentials, Visual",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.6084/m9.figshare.9970619.v1",
@@ -19,46 +49,31 @@
       "identifier": "https://nemar.org/dataset/nm001198",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1371/journal.pone.0235309",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "SSVEP-recognition (Minami et al., 2019)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "1.57 GB (89 files)"
   ],
   "formats": [
     ".eeg",
+    ".html",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "description": "EEG recordings from 11 participants collected to study how steady-state visually evoked potentials (SSVEP) are modulated by differences in recognition condition. The dataset covers four experimental tasks (exp1-exp4) with 44 recordings, sampled at 200 Hz. It is a BIDS conversion of the figshare release supplementing Minami et al., published in PLoS ONE.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "steady-state visually evoked potential"
-    },
-    {
-      "term": "SSVEP"
-    },
-    {
-      "term": "visual recognition"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
-    }
-  ],
-  "source_hash": "976ed09dfea5cc505a886fff2649d4242cc1eff85f27fccd7219e66fada10786"
+  "methods_description": "EEG was acquired at 512 Hz with a BioSemi ActiveTwo amplifier using 64 scalp electrodes and 8 auxiliary EXG inputs, then downsampled to 200 Hz in EEGLAB. Each participant completed 4 blocks of 30 trials. Each trial had a 1,000 ms fixation, a 2,500 ms flickering binary image, a recognition response, a 2,500 ms flickering grayscale image, and a second recognition response.",
+  "source_hash": "ade5b908dd5fdb696ecb9e1a758113080ddb1e6b89b44d253f776981f9b651f9"
 }
