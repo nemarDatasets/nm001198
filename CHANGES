@@ -1,3 +1,6 @@
+1.0.2 2026-12-06
+  - Set DatasetType 'derivative' (EEGLAB 512->200 Hz resampling provenance), add verbatim Toyohashi University of Technology EthicsApprovals (10.1371/journal.pone.0235309), set BioSemi ActiveTwo sidecar metadata, retype EXG1-8 (MISC) and Status (TRIG) with n/a cutoffs, add sourcedata/README and NeuralReport QC.
+
 1.0.1 2026-12-05
   - aligned README H1 title with dataset Name.
   - normalized SourceDatasets DOI to bare identifier.
@@ -9,4 +12,4 @@
   - Version in dataset_description.json set to 1.0.1 (was 1.0.0).
 
 1.0.0 2026-12-05
-  - NEMAR BIDS conversion of SSVEP-recognition (Minami et al., 2019) (DOI 10.6084/m9.figshare.9970619.v1): recordings converted without altering the signals.
+  - NEMAR BIDS conversion of SSVEP-recognition (Minami et al., 2019) (DOI 10.6084/m9.figshare.9970619.v1): recordings converted with signal samples preserved unchanged.

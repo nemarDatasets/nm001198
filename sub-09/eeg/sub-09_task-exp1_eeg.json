@@ -1,18 +1,24 @@
 {
   "TaskName": "exp1",
-  "Manufacturer": "Brain Products",
-  "PowerLineFrequency": "n/a",
+  "Manufacturer": "BioSemi",
+  "PowerLineFrequency": 60,
   "SamplingFrequency": 200.0,
-  "SoftwareFilters": "n/a",
+  "SoftwareFilters": {
+    "EEGLAB pop_resample anti-aliasing decimation (upstream 512 Hz to 200 Hz)": {
+      "ResampledSamplingFrequencyHz": 200.0
+    }
+  },
   "RecordingDuration": 680.995,
   "RecordingType": "continuous",
-  "EEGReference": "n/a",
+  "EEGReference": "CMS/DRL",
   "EEGGround": "n/a",
-  "EEGPlacementScheme": "n/a",
-  "EEGChannelCount": 73,
+  "EEGPlacementScheme": "Extended 10-20 system (64 active Ag/AgCl sintered electrodes)",
+  "EEGChannelCount": 64,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
-  "TriggerChannelCount": 0
+  "MiscChannelCount": 8,
+  "TriggerChannelCount": 1,
+  "ManufacturersModelName": "ActiveTwo",
+  "TaskDescription": "Block 1 of 4 (30 trials/block): 7.5 Hz flickering 2-tone binary ambiguous image (BI, 2500 ms) followed by paired grayscale disambiguating image (GI, 2500 ms) with subjective recognition button responses."
 }

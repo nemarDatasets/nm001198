@@ -1,10 +1,12 @@
 {
   "Name": "SSVEP-recognition (Minami et al., 2019)",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Tetsuto Minami"
+    "Tetsuto Minami",
+    "Kodai Azuma",
+    "Shigeki Nakauchi"
   ],
   "SourceDatasets": [
     {
@@ -13,8 +15,23 @@
     }
   ],
   "ReferencesAndLinks": [
+    "https://doi.org/10.1371/journal.pone.0235309",
     "https://figshare.com/articles/SSVEP-recognition/9970619/1"
   ],
-  "Version": "1.0.1",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "Version": "1.0.2",
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "EEGLAB toolbox (upstream resampling, Minami et al. 2020)",
+      "Version": "14.1.2",
+      "Description": "Continuous 512 Hz BioSemi ActiveTwo BDF recordings downsampled to 200 Hz via EEGLAB pop_resample prior to trial epoching."
+    },
+    {
+      "Name": "MNE-BIDS / pybv BrainVision conversion",
+      "Description": "Converted upstream EEGLAB .set/.fdt files to IEEE float32 BrainVision (.vhdr/.vmrk/.eeg) BIDS format."
+    }
+  ],
+  "EthicsApprovals": [
+    "The experimental procedures were approved by the Committee for Human Research of Toyohashi University of Technology, and the experiment was strictly conducted in accordance with the approved guidelines of the committee."
+  ]
 }

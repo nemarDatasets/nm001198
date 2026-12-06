@@ -1,46 +1,29 @@
 # SSVEP-recognition (Minami et al., 2019)
 
-## What this dataset is
+## Dataset overview
 
-BIDS (raw) EEG dataset: SSVEP-recognition. This deposit contains 11 participant(s); 44 EEG recording(s); task(s): exp1, exp2, exp3, exp4. Source record: https://figshare.com/articles/SSVEP-recognition/9970619/1.
-Supplementary material for Minami et al., "Steady-state visually evoked potential is modulated by the difference of recognition condition", PLoS ONE
+Continuous `200.0 Hz` downsampled BioSemi ActiveTwo EEG recordings (`DatasetType: "derivative"`, `44` recordings across `11` participants `sub-01`..`sub-11` and `4` experimental blocks `task-exp1`..`task-exp4`) investigating steady-state visually evoked potentials (SSVEPs) during perceptual disambiguation of 2-tone Mooney/ambiguous figures at Toyohashi University of Technology, Toyohashi, Aichi, Japan:
 
-This BIDS dataset contains 44 recordings (44 EEGLAB) from 11 subject labels, 8.0 h of data in total (measured from the file headers).
+- Upstream Figshare release: Tetsuto Minami, https://figshare.com/articles/SSVEP-recognition/9970619/1 (`10.6084/m9.figshare.9970619.v1`, DataCite licence `CC-BY-4.0`)
+- Companion article: Minami, Azuma, and Nakauchi (2020), "Steady-state visually evoked potential is modulated by the difference of recognition condition", *PLOS ONE* 15(7):e0235309, https://doi.org/10.1371/journal.pone.0235309
 
+Total duration across all 44 BrainVision recordings is `8.00 hours` measured directly from the recording headers.
 
-## Citation and contact
+## Participant count and experimental design
 
-Tetsuto Minami. "SSVEP-recognition". https://figshare.com/articles/SSVEP-recognition/9970619/1. This deposit is a BIDS conversion of that release (EEGLAB signals rewritten as float32 BrainVision, see below).
+Participant count: Minami et al. (2020) recruited 15 participants (2 females, ages 21-40, mean 23 years) and excluded 4 prior to analysis (1 due to poor task performance and 3 due to >50% motion-artifact trial rejection), releasing all 11 analyzed participants (s1..s11 -> sub-01..sub-11, 4 experimental blocks exp1..exp4 each = 44 recordings) on Figshare 9970619.v1. No per-subject demographic table is included in the Figshare deposit (`participants.tsv` lists `sub-01`..`sub-11`).
 
-## Source
-Upstream record: SSVEP-recognition (Minami et al., 2019), https://doi.org/10.6084/m9.figshare.9970619.v1 (CC-BY-4.0), retrieved 2026-12-05.
-Participant count: the upstream record's description states no participant count (its other files or its paper may); the 11 subject labels come from the upstream file and folder names, and no mapping of labels to participants was added or inferred.
+Each participant completed 4 blocks (`task-exp1`, `task-exp2`, `task-exp3`, `task-exp4`) of 30 trials per block. On each trial, after a `1,000 ms` fixation, a 2-tone binary image (`BI`) flickered at `7.5 Hz` for `2,500 ms` followed by a `2,000 ms` recognition response window, and then the corresponding grayscale image (`GI`) flickered at `7.5 Hz` for `2,500 ms` followed by a second recognition response.
 
-## What was converted
-- Every EEG/physiological recording in EEGLAB format found in the upstream record, one BIDS recording per upstream file. Subject, session, task and run labels come from the upstream file and folder names.
+## Acquisition, upstream resampling, channels, and BIDS conversion
 
-- The source recordings were EEGLAB `.set` files (44 converted). NEMAR does not distribute MATLAB containers, so each was rewritten as BrainVision (`.vhdr/.vmrk/.eeg`, IEEE float32) with MNE-Python and pybv. Sample values agree with the source to float32 precision (largest relative difference 6.0e-08) and the 0 event markers inside the recorded samples were preserved.
+Signals were acquired at `512 Hz` (`60 Hz` mains in Aichi, Japan) using a `BioSemi ActiveTwo` amplifier (`CMS/DRL` common-mode loop) with 64 active Ag/AgCl scalp electrodes (`Fp1`..`O2` in the extended 10–20 montage), 8 auxiliary `EXG1`–`EXG8` inputs (including 2 horizontal outer-canthi EOG and 2 right-eye vertical EOG electrodes plus 4 auxiliary inputs, typed `MISC` in `*_channels.tsv` because individual EXG pin labels are not recorded in `.set` `chanlocs`), and channel 73 `Status` (`TRIG`). Prior to uploading `s1_exp1.set/.fdt`..`s11_exp4.set/.fdt` to Figshare, the authors downsampled the continuous 73-channel BDF recordings from `512 Hz` to `200.0 Hz` in `EEGLAB (v14.1.2)` (`setname = "BDF file resampled"`) without first extracting discrete events into `EEG.event` (`EEG.event` is empty across all 44 `.set` files and channel `Status` reflects the anti-alias-filtered trigger waveform; therefore no `*_events.tsv` files are present). Because NEMAR does not distribute MATLAB containers, all 44 `.set/.fdt` pairs were converted one-to-one into IEEE float32 BrainVision (`.vhdr/.vmrk/.eeg`, max relative difference `6.0e-08`), with `low_cutoff` and `high_cutoff` in `*_channels.tsv` set to `n/a` (rather than the `0.0 / 100.0 Hz` pybv Nyquist placeholder).
 
-## What was left out
-Files of the upstream record that are not recordings are not part of this deposit: 44 .set file(s); 44 .fdt file(s). See the upstream record above for those files. No per-subject demographics were added: `participants.tsv` lists the subject labels only.
+## Quality-control derivatives
 
-## Conversion
+- `derivatives/neuralreport/` contains the 4-file automated BIDS quality-control report (`summary.json`, `report.html`, `dataset_description.json`, and `README.md`) generated during NEMAR curation; it is not upstream data.
 
-Packaged as BIDS EEG (`DatasetType`: `raw`) with BIDS sidecars with signal values preserved (EEGLAB sources to float32 precision). Sidecar sampling frequency: 200.0 Hz.
+## Licence and ethics approvals
 
-## Licence and ethics status (2026-12-05)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the open licence stated by the source record).
-- No ethics statement was found in the source record or its publication, so `EthicsApprovals` is not set for this dataset.
-
-## At a glance
-
-- 11 participant(s); 44 EEG recording(s); task(s): exp1, exp2, exp3, exp4; device (sidecar): Brain Products; sampling 200.0 Hz (signal values preserved, EEGLAB sources to float32 precision; details in Conversion above).
-
-## Licence basis
-
-The Figshare API record states no licence; the licence of this deposit (CC-BY-4.0) is taken from the DataCite rights of the record's DOI 10.6084/m9.figshare.9970619.v1.
-
-## Ethics
-
-No ethics statement was found in the source record or its publication. `EthicsApprovals` is therefore not set in `dataset_description.json`.
+- Licence: `CC-BY-4.0` (declared in DataCite rights metadata for `10.6084/m9.figshare.9970619.v1` and PLOS ONE Data Availability).
+- Ethics approval (from Minami et al., 2020, https://doi.org/10.1371/journal.pone.0235309, recorded verbatim in `dataset_description.json` `EthicsApprovals`): "The experimental procedures were approved by the Committee for Human Research of Toyohashi University of Technology, and the experiment was strictly conducted in accordance with the approved guidelines of the committee."
