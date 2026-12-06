@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SSVEP-recognition (Minami et al., 2019)",
-  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings from 11 participants viewing flickering (7.5 Hz) 2-tone Mooney/ambiguous images and their corresponding grayscale images. The dataset investigates how steady-state visually evoked potentials (SSVEPs) are modulated by perceptual recognition conditions. Data were downsampled to 200 Hz and converted to BIDS in BrainVision format from the original figshare release.",
+  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings (downsampled to 200 Hz) from 11 participants performing a steady-state visually evoked potential (SSVEP) task. Participants viewed flickering (7.5 Hz) 2-tone Mooney/ambiguous images followed by their paired grayscale images and reported subjective recognition. The dataset is a BIDS-formatted derivative of the original Figshare release and supports investigation of how SSVEPs are modulated by recognition condition.",
+  "methods_description": "EEG was acquired at 512 Hz with a BioSemi ActiveTwo system (64 scalp electrodes plus 8 EXG inputs) and downsampled to 200 Hz in EEGLAB. Each trial comprised a 1,000 ms fixation, a 2,500 ms 7.5 Hz flickering binary image, a recognition button response, then the paired grayscale image flickering for 2,500 ms with a second response. Each participant completed four blocks of 30 trials. Recordings were converted to BrainVision format in BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -17,16 +18,16 @@
       "term": "EEG"
     },
     {
-      "term": "steady-state visually evoked potentials"
+      "term": "steady-state visually evoked potential"
     },
     {
       "term": "visual perception"
     },
     {
-      "term": "Mooney figures"
+      "term": "Mooney images"
     },
     {
-      "term": "object recognition"
+      "term": "ambiguous figures"
     },
     {
       "term": "Evoked Potentials, Visual",
@@ -62,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.57 GB (89 files)"
+    "1.57 GB (134 files)"
   ],
   "formats": [
     ".eeg",
@@ -74,6 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "EEG was acquired at 512 Hz with a BioSemi ActiveTwo amplifier using 64 scalp electrodes and 8 auxiliary EXG inputs, then downsampled to 200 Hz in EEGLAB. Each participant completed 4 blocks of 30 trials. Each trial had a 1,000 ms fixation, a 2,500 ms flickering binary image, a recognition response, a 2,500 ms flickering grayscale image, and a second recognition response.",
-  "source_hash": "ade5b908dd5fdb696ecb9e1a758113080ddb1e6b89b44d253f776981f9b651f9"
+  "source_hash": "9a36d2d21d1600b107132e2f4922d5617c3847752cb47d18b8a39a541b160166"
 }
