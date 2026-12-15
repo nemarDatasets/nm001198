@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SSVEP-recognition (Minami et al., 2019)",
-  "description": "Continuous 64-channel BioSemi ActiveTwo EEG recordings (downsampled to 200 Hz) from 11 participants performing a steady-state visually evoked potential (SSVEP) task. Participants viewed flickering (7.5 Hz) 2-tone Mooney/ambiguous images followed by their paired grayscale images and reported subjective recognition. The dataset is a BIDS-formatted derivative of the original Figshare release and supports investigation of how SSVEPs are modulated by recognition condition.",
-  "methods_description": "EEG was acquired at 512 Hz with a BioSemi ActiveTwo system (64 scalp electrodes plus 8 EXG inputs) and downsampled to 200 Hz in EEGLAB. Each trial comprised a 1,000 ms fixation, a 2,500 ms 7.5 Hz flickering binary image, a recognition button response, then the paired grayscale image flickering for 2,500 ms with a second response. Each participant completed four blocks of 30 trials. Recordings were converted to BrainVision format in BIDS.",
+  "description": "Steady-state visually evoked potential (SSVEP) EEG recordings from 11 participants viewing flickering 2-tone Mooney (ambiguous) images and their paired grayscale images at 7.5 Hz. The study examines how SSVEP responses are modulated by differences in recognition condition during perceptual disambiguation. Data are BioSemi ActiveTwo 64-channel EEG recordings, downsampled to 200 Hz and converted to BIDS in BrainVision format.",
+  "methods_description": "EEG was acquired at 512 Hz with a BioSemi ActiveTwo amplifier (64 scalp electrodes plus 8 EXG channels) and downsampled to 200 Hz in EEGLAB. Each trial had a 1,000 ms fixation, then a 2,500 ms flickering binary image followed by a recognition button response, then the paired grayscale image flickered for 2,500 ms followed by a second response. Participants completed 4 blocks of 30 trials.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,13 @@
       "term": "steady-state visually evoked potential"
     },
     {
-      "term": "visual perception"
-    },
-    {
       "term": "Mooney images"
     },
     {
-      "term": "ambiguous figures"
+      "term": "visual recognition"
+    },
+    {
+      "term": "perceptual disambiguation"
     },
     {
       "term": "Evoked Potentials, Visual",
@@ -75,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "9a36d2d21d1600b107132e2f4922d5617c3847752cb47d18b8a39a541b160166"
+  "source_hash": "3846ce6d2b6f6775c53a0c7c8ea41e04d2a4b6cd4a698600de7c400ac301a67c"
 }
