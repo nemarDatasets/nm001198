@@ -1,4 +1,5 @@
 1.0.3 2026-12-06
+  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Relabel blocks exp1..exp4 from separate task labels to single task 'ssveprecognition' with run-1..run-4 across all 44 recordings, set dataset_description.json Authors to upstream Figshare creator ['Tetsuto Minami'] (citing Azuma & Nakauchi in README/ReferencesAndLinks), document empirical 60 Hz PSD line verification, and refresh NeuralReport QC.
 
 1.0.2 2026-12-06

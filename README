@@ -1,5 +1,7 @@
 # SSVEP-recognition (Minami et al., 2019)
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 ## Dataset overview
 
 Continuous `200.0 Hz` downsampled BioSemi ActiveTwo EEG recordings (`DatasetType: "derivative"`, `44` recordings across `11` participants `sub-01`..`sub-11`, single task `task-ssveprecognition`, `run-1`..`run-4`) investigating steady-state visually evoked potentials (SSVEPs) during perceptual disambiguation of 2-tone Mooney/ambiguous figures at Toyohashi University of Technology, Toyohashi, Aichi, Japan:
