@@ -4,7 +4,9 @@
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Tetsuto Minami"
+    "Tetsuto Minami",
+    "Kodai Azuma",
+    "Shigeki Nakauchi"
   ],
   "SourceDatasets": [
     {

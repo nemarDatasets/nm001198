@@ -7,7 +7,6 @@
   - Relabel blocks exp1..exp4 from separate task labels to single task 'ssveprecognition' with run-1..run-4 across all 44 recordings, set dataset_description.json Authors to upstream Figshare creator ['Tetsuto Minami'] (citing Azuma & Nakauchi in README/ReferencesAndLinks), document empirical 60 Hz PSD line verification, and refresh NeuralReport QC.
 
 1.0.2	2026-12-06
-  - Set DatasetType 'derivative' (EEGLAB 512->200 Hz resampling provenance), add verbatim Toyohashi University of Technology EthicsApprovals (10.1371/journal.pone.0235309), set BioSemi ActiveTwo sidecar metadata, retype EXG1-8 (MISC) and Status (TRIG) with n/a cutoffs, add sourcedata/README and NeuralReport QC.
 
 1.0.1	2026-12-05
   - aligned README H1 title with dataset Name.

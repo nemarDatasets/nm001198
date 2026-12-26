@@ -29,3 +29,7 @@ The automated NeuralReport summary and HTML report in `derivatives/neuralreport/
 From the Participants section of [Minami et al. (2020)](https://doi.org/10.1371/journal.pone.0235309)
 
 > The experimental procedures were approved by the Committee for Human Research of Toyohashi University of Technology, and the experiment was strictly conducted in accordance with the approved guidelines of the committee.
+
+## Directory Layout
+
+Data follow standard BIDS organization: each participant folder `sub-<label>/` contains recording files alongside JSON/TSV sidecars. Root-level files include `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`. Quality-control outputs are stored under `derivatives/neuralreport/`.
