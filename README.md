@@ -33,3 +33,7 @@ From the Participants section of [Minami et al. (2020)](https://doi.org/10.1371/
 ## Directory Layout
 
 Data follow standard BIDS organization: each participant folder `sub-<label>/` contains recording files alongside JSON/TSV sidecars. Root-level files include `dataset_description.json`, `participants.tsv`, `participants.json`, `CHANGES`, `LICENSE`, and `README`. Quality-control outputs are stored under `derivatives/neuralreport/`.
+
+## Authorship Note
+
+The upstream Figshare deposit lists Tetsuto Minami as the sole repository creator. Kodai Azuma and Shigeki Nakauchi are included in `dataset_description.json` `Authors` (matching `.nemar/metadata.json`) as co-authors of the associated publication.
