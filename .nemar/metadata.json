@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SSVEP-recognition (Minami et al., 2019)",
-  "description": "EEG recordings from 11 participants performing a recognition task in which steady-state visually evoked potentials (SSVEPs) were elicited by 7.5 Hz flickering ambiguous binary images and their grayscale counterparts. The dataset contains 44 continuous recordings (four blocks per participant) from 64 scalp channels plus eye-movement channels, downsampled to 200 Hz and converted to BrainVision BIDS format. It supports study of how SSVEP amplitude is modulated by recognition condition.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo amplifier (64 scalp channels plus eight EXG channels for eye movements) at 512 Hz. Each block comprised 30 trials in which a binary image followed by its grayscale counterpart flickered at 7.5 Hz for 2.5 s, and participants reported recognition after each image. Signals were downsampled to 200 Hz with EEGLAB and converted to BrainVision format.",
+  "description": "EEG recordings from 11 participants viewing flickering (7.5 Hz) ambiguous binary and grayscale images while steady-state visually evoked potentials (SSVEPs) were measured during image recognition. The derivative comprises 44 continuous BrainVision recordings (four blocks of 30 trials per participant), downsampled from 512 Hz to 200 Hz. It supports investigation of how SSVEP responses are modulated by recognition condition.",
+  "methods_description": "64 scalp EEG channels and eight EXG channels (horizontal and vertical eye movements) were recorded with a BioSemi ActiveTwo amplifier at 512 Hz. Each trial presented a fixation, then a binary image followed by its grayscale counterpart, each flickering at 7.5 Hz for 2.5 s, and participants reported recognition after each image. Signals were downsampled to 200 Hz with EEGLAB and converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -63,7 +63,7 @@
     "eeg"
   ],
   "sizes": [
-    "1.57 GB (134 files)"
+    "1.57 GB (89 files)"
   ],
   "formats": [
     ".eeg",
@@ -75,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "506ca75b0639a3464543d17ad67ab8f67d792abf7691448b4883e56c359c096e"
+  "source_hash": "e69f5c8d792e9a05ae291d50e9f5f38c681e9246cc33876654166353d107fe7e"
 }
