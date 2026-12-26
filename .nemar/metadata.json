@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "SSVEP-recognition (Minami et al., 2019)",
-  "description": "EEG derivative of 44 continuous recordings from 11 participants measuring steady-state visually evoked potentials (SSVEPs) while they tried to recognize ambiguous binary and grayscale images flickering at 7.5 Hz. The original BioSemi ActiveTwo recordings (64 scalp channels plus eye-movement channels, 512 Hz) were downsampled to 200 Hz and converted to BrainVision BIDS format. The data support investigation of how SSVEP amplitude is modulated by recognition condition.",
-  "methods_description": "64-channel scalp EEG was recorded with a BioSemi ActiveTwo amplifier at 512 Hz, along with horizontal and vertical eye movements (eight EXG channels). Each of four blocks per participant comprised 30 trials in which a binary image and then its grayscale counterpart flickered at 7.5 Hz for 2.5 s, and participants reported recognition after each image. Signals were downsampled to 200 Hz with EEGLAB and converted to 32-bit float BrainVision files.",
+  "description": "EEG derivative dataset of steady-state visually evoked potentials (SSVEPs) recorded while participants tried to recognize ambiguous images flickering at 7.5 Hz. It contains 44 continuous recordings from 11 participants (four blocks each), downsampled from 512 Hz to 200 Hz and converted to BrainVision BIDS format. The data support investigation of how SSVEP responses are modulated by recognition conditions.",
+  "methods_description": "64-channel scalp EEG was recorded with a BioSemi ActiveTwo amplifier at 512 Hz, along with horizontal and vertical eye movements (eight EXG channels). Each block comprised 30 trials in which a binary image and then its grayscale counterpart flickered at 7.5 Hz for 2.5 s, and participants reported recognition after each image. Signals were downsampled to 200 Hz with EEGLAB and converted to BrainVision format.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -21,13 +21,13 @@
       "term": "steady-state visually evoked potentials"
     },
     {
-      "term": "SSVEP"
-    },
-    {
       "term": "visual recognition"
     },
     {
       "term": "ambiguous images"
+    },
+    {
+      "term": "BioSemi"
     },
     {
       "term": "Evoked Potentials, Visual",
@@ -75,5 +75,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "025d22208322f8dce8f17d57357c7c1056391f2dfa78fb03611cab90d01870d7"
+  "source_hash": "06b13a2d798da9899595512636bc91a118569270968375279b5cc5515284a598"
 }
