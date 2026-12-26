@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001198-blue)](https://doi.org/10.82901/nemar.nm001198)
+
 # SSVEP-recognition (Minami et al., 2019)
 
 This EEG derivative contains 44 continuous BrainVision recordings from 11 participants. Minami and colleagues measured steady-state visually evoked potentials (SSVEPs) as participants tried to recognize ambiguous images. The source signals were downsampled from 512 Hz to 200 Hz before conversion to BIDS.
