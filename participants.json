@@ -1,5 +1,5 @@
 {
   "participant_id": {
-    "Description": "Subject label taken from the upstream file or folder names"
+    "Description": "Unique BIDS participant label shared across the four experimental blocks."
   }
 }

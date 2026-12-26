@@ -9,16 +9,16 @@
   "SourceDatasets": [
     {
       "DOI": "10.6084/m9.figshare.9970619.v1",
-      "URL": "https://figshare.com/articles/SSVEP-recognition/9970619/1",
+      "URL": "https://figshare.com/articles/dataset/SSVEP-recognition/9970619/1",
       "Version": "1"
     }
   ],
   "ReferencesAndLinks": [
     "https://doi.org/10.1371/journal.pone.0235309",
-    "https://figshare.com/articles/SSVEP-recognition/9970619/1"
+    "https://figshare.com/articles/dataset/SSVEP-recognition/9970619/1"
   ],
-  "Version": "1.0.3",
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "Version": "1.0.4",
+  "HowToAcknowledge": "Please cite Tetsuto Minami, SSVEP-recognition, Figshare, version 1 (https://doi.org/10.6084/m9.figshare.9970619.v1), and Minami, Azuma and Nakauchi (2020), https://doi.org/10.1371/journal.pone.0235309.",
   "GeneratedBy": [
     {
       "Name": "EEGLAB toolbox (upstream resampling, Minami et al. 2020)",
